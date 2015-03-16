@@ -13,14 +13,14 @@ _**imogene**_ is basicaly a set of [Eclipse](http://www.eclipse.org/) plugin. It
 The generated Information Systems include the following functionalities:
 
 ### Data collection: ###
-    * The data collection/consultation in mobile situations (create/search/update)
-    * The ability to collect data in connected or disconnected mode
-    * The data storage in a central relational database
-    * The automatic data synchronization between the applications running in connected/disconnected mode and the central database
-    * The collection/consultation/analysis of the data from anywhere via a Web interface.
-    * The collection, transmission and storage of binary data (photo, sound, video, etc)
-    * The use of bar code (including [QR code](http://en.wikipedia.org/wiki/QR_Code/))
-    * The acquisition of GPS coordinates
+* The data collection/consultation in mobile situations (create/search/update)
+* The ability to collect data in connected or disconnected mode
+* The data storage in a central relational database
+* The automatic data synchronization between the applications running in connected/disconnected mode and the central database
+* The collection/consultation/analysis of the data from anywhere via a Web interface.
+* The collection, transmission and storage of binary data (photo, sound, video, etc)
+* The use of bar code (including [QR code](http://en.wikipedia.org/wiki/QR_Code/))
+* The acquisition of GPS coordinates
 ### User Notification: ###
     * The ability to automatically send to users alerts or messages (SMS, Email or pop-up windows displayed in the web interface) when specific events occur in the system (alert a user when a given form is created, when x forms with a field having a given value are entered in the system, etc).
 ### User privilege management: ###

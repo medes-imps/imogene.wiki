@@ -35,7 +35,7 @@ The generated Information Systems include the following functionalities:
 * The ability to communicate with existing Information Systems. This interoperability is based on web services that enable communication between applications.
 
 ## Remote update:
-    * The IS applications are based on technologies and follow development standards that enable a remote update of the deployed applications.
+* The IS applications are based on technologies and follow development standards that enable a remote update of the deployed applications.
 
 The documentation of the project can be found [here](https://drive.google.com/folderview?id=0B9rSjd8TVOviLWxxcmc0aDNIaVU&usp=sharing).
 

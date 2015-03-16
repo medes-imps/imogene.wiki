@@ -23,39 +23,38 @@ The generated Information Systems include the following functionalities:
 * The acquisition of GPS coordinates
 
 ## User Notification:
-* The ability to automatically send to users alerts or messages (SMS, Email or pop-up windows displayed in the web interface) when specific events occur in the system (alert a user when a given form is created, when x forms with a field having a given value are entered in the system, etc).
+The ability to automatically send to users alerts or messages (SMS, Email or pop-up windows displayed in the web interface) when specific events occur in the system (alert a user when a given form is created, when x forms with a field having a given value are entered in the system, etc).
 
 ## User privilege management:
-* The ability to manage user privileges based on users and roles associations.
+The ability to manage user privileges based on users and roles associations.
 
-### Internationalization:
-* The ability to provide internationalized user interfaces.
+## Internationalization:
+The ability to provide internationalized user interfaces.
 
 ## Interoperability:
-* The ability to communicate with existing Information Systems. This interoperability is based on web services that enable communication between applications.
+The ability to communicate with existing Information Systems. This interoperability is based on web services that enable communication between applications.
 
 ## Remote update:
-* The IS applications are based on technologies and follow development standards that enable a remote update of the deployed applications.
-
-The documentation of the project can be found [here](https://drive.google.com/folderview?id=0B9rSjd8TVOviLWxxcmc0aDNIaVU&usp=sharing).
+The IS applications are based on technologies and follow development standards that enable a remote update of the deployed applications.
 
 # Presentation video
-
-  * Discover the _**imogene**_ capabilities in the following video
+Discover the _**imogene**_ capabilities in the following video
 
 <a href='http://www.youtube.com/watch?feature=player_embedded&v=MhAi-ev7pJA' target='_blank'><img src='http://img.youtube.com/vi/MhAi-ev7pJA/0.jpg' width='480' height=390 /></a>
 
 # Starting Points
-
-  * Discover the ImogeneConcept
-  * Check the ImogeneReferences
-  * Read some UserExperience
-  * Find out HowToInstall the studio
-  * Find out HowToUse the studio
-  * Check the ImogeneFaq
-  * Discover the ImogeneRoadmap
-  * Try the ImogeneDemo application
+* Discover the ImogeneConcept
+* Check the ImogeneReferences
+* Read some UserExperience
+* Find out HowToInstall the studio
+* Find out HowToUse the studio
+* Check the ImogeneFaq
+* Discover the ImogeneRoadmap
+* Try the ImogeneDemo application
 
 # Contact
-
 For more information about _**imogene**_ please contact: [Medes-IMPS](mailto:imogene.medes@gmail.com)
+
+# Documentation
+
+The documentation of the project can be found [here](https://drive.google.com/folderview?id=0B9rSjd8TVOviLWxxcmc0aDNIaVU&usp=sharing).

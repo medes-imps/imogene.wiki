@@ -8,7 +8,7 @@ Make sure you read our documentation on how the [dependency management](Contribu
 
 Get a local copy of the imogene `tools` repository with this command:
 ```
-git clone https://github.com/medessss
+git clone https://github.com/medes-imps/imogene.tools.git
 ```
 Import the project to your eclipse.
 

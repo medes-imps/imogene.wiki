@@ -1,7 +1,3 @@
-
-
-
-
 # Resources and actions implied when using imogene #
 
 <table cellspacing='0' border='2px'>

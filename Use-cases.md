@@ -47,11 +47,11 @@ A logical framework does usually comply with a reference "Result based framework
 
 In the model, we have 3 main actors:
 
-  1. - The "programme officer" are responsible to define their main objectives and record the baseline (value at n) for each of the indicators that linked with the defined objectives. The programme officer is also responsible for the selection of project proposal
+1. The "programme officer" are responsible to define their main objectives and record the baseline (value at n) for each of the indicators that linked with the defined objectives. The programme officer is also responsible for the selection of project proposal
 
- 2 - The "project leader" record the project proposal description (i.e. the definition of the population group and sites were the project is offering to operate plus a combination of activities, indicators and targeted post-project value per indicator) inline with the objectives define in the above programme
+2. The "project leader" record the project proposal description (i.e. the definition of the population group and sites were the project is offering to operate plus a combination of activities, indicators and targeted post-project value per indicator) inline with the objectives define in the above programme
 
- 3 - The "monitoring and Evaluation officer" organize field visits.  When he reaches a site, he retrieves the different activities of the project proposal selected by the programme officer. Then he record the observed value for each of the indicators defined in the various project description. The report showing the value of the indicators will be the frist part of the project monitoring report (the second one concerning usually the financial aspects)
+3. The "monitoring and Evaluation officer" organize field visits.  When he reaches a site, he retrieves the different activities of the project proposal selected by the programme officer. Then he record the observed value for each of the indicators defined in the various project description. The report showing the value of the indicators will be the frist part of the project monitoring report (the second one concerning usually the financial aspects)
 
 Each indicator has therefore a standard (defined  for instance in [Sphere](http://www.sphereproject.org/)), a baseline (defined in the programme), a target (expected value at n=1 set in the project proposal) and a possibly many observed values (as recorded at n+1 by the monitoring officer)
 

@@ -13,7 +13,7 @@ The MDA approach aims to separate the design of an application from its architec
 
 The system functionalities are defined using a platform-independent model. Then, this model is automatically converted to one or more specific applications.
 
-![](https://github.com/medes-imps/imogene.wiki/blob/master/images/mda.png)
+![](https://github.com/medes-imps/imogene/wiki/images/mda.png)
 
 This approach enables to **concentrate on the user's needs** and to **quickly develop and update applications** since the development effort consists in modeling the application functionalities, the technical aspects are then handled by automated generation tools.
 

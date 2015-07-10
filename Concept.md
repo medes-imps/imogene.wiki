@@ -13,7 +13,7 @@ The MDA approach aims to separate the design of an application from its architec
 
 The system functionalities are defined using a platform-independent model. Then, this model is automatically converted to one or more specific applications.
 
-![](https://github.com/medes-imps/imogene.wiki/blob/master/images/mda.png)
+![](https://github.com/medes-imps/imogene/wiki/images/mda.png)
 
 This approach enables to **concentrate on the user's needs** and to **quickly develop and update applications** since the development effort consists in modeling the application functionalities, the technical aspects are then handled by automated generation tools.
 
@@ -29,7 +29,7 @@ The first phase consists in modeling the business entities of the Information Sy
 
 Based on this model, the platform will enable, in the second phase, to generate all the components of the Information System.
 
-![](https://github.com/medes-imps/imogene.wiki/blob/master/images/modelling.png)
+![](https://github.com/medes-imps/imogene/wiki/images/modelling.png)
 
 Thanks to this principle, **imogene** enables to easily update an existing deployed information system. This process just requires to update the data model that contains the information about the form design and to regenerate and redeploy the applications.
 
@@ -47,6 +47,6 @@ To provide these functionalities, the **imogene** IS includes a set of multi-pla
 
   * **A Synchronization server** : This application enables to automatically synchronize the data between the applications running in disconnected mode (mobile and Desktop applications) and the Information System central database.
 
-![](https://github.com/medes-imps/imogene.wiki/blob/master/images/is_archi.png)
+![](https://github.com/medes-imps/imogene/wiki/images/is_archi.png)
 
 Thanks to this set of applications, the **imogene** information system is accessible by the maximum number of persons and is accessible in a maximum set of situations.

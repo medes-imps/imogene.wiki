@@ -8,7 +8,7 @@ _**imogene**_ is specifically designed for **data managers** who do not have adv
 
 _**imogene**_ is basicaly a set of [Eclipse](http://www.eclipse.org/) plugin. It takes advantage of the code already developed in renowned existing open source projects like [Spring](http://www.springsource.org/), [Hibernate](http://www.hibernate.org/), [Apache Tomcat](http://tomcat.apache.org/) or [Google Web tool Kit](http://code.google.com/webtoolkit/).
 
-![http://imogene.googlecode.com/svn/wiki/images/is_archi.png](http://imogene.googlecode.com/svn/wiki/images/is_archi.png)
+![](https://github.com/medes-imps/imogene/wiki/images/is_archi.png)
 
 The generated Information Systems include the following functionalities:
 

@@ -50,7 +50,7 @@ More information about the project can be found [here](http://www.cnes.fr/web/CN
   * Funding:	ESA with co-funding from Georgian ministry of health, Global Funds and the National Centre for Tuberculosis in Georgia
   * Partners:	MEDES, GMV, Telemedecine Technologies SA
 
-![](https://github.com/medes-imps/imogene/wiki/images/nctbld.JPG
+![](https://github.com/medes-imps/imogene/wiki/images/nctbld.jpg)
 
 The project aimed to set up an operational service for the surveillance and reporting of tuberculosis and multi-drug resistant tuberculosis cases in Georgia. The solution is now fully operational. The system is used on a daily basis and nationwide by the National Centre for Tuberculosis in Georgia.
 In this project, **imogene** was used to generate a Web application that was customized to meet the specific needs of Tuberculosis cases management.

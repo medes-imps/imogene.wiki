@@ -11,6 +11,7 @@
 * [[How to contribute|Contribute]]
   * [[Maven tools for Imogene]]
 * [[Google Summer of Code]]
+  * [[How to apply]]
   * [[GSoC 2015]]
   * [[GSoC 2016]]
 * [[FAQ]]

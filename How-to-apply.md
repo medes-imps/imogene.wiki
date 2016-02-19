@@ -4,7 +4,7 @@ The following procedure is applied to students:
 
 1. Pick up a subject.
 2. Contact the mentor of the project by presenting yourself with a small resume.
-3. Make sure to fulfill the [requirements](###Requirements). Do not hesitate to get in touch with us during this step.
+3. Make sure to fulfill the [requirements](#requirements). Do not hesitate to get in touch with us during this step.
 
 ###Proposal
 

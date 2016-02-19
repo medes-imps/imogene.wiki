@@ -1,8 +1,10 @@
+###Procedure
+
 The following procedure is applied to students:
 
 1. Pick up a subject.
 2. Contact the mentor of the project by presenting yourself with a small resume.
-3. Make sure to fulfill the [requirements](#requirements). Do not hesitate to get in touch with us during this step.
+3. **Make sure to fulfill the [requirements](#requirements)**. Do not hesitate to get in touch with us during this step.
 
 ###Proposal
 
@@ -28,7 +30,9 @@ The proposal must also include some information about you, a small resume would 
 
 ###Requirements
 
-If you are willing to apply make sure to fulfill the prerequisites below. We are asking for a **daily commit** and a **weekly report** of your work make sure to include these informations in your proposal.
+If you are willing to apply make sure to fulfill the prerequisites below.
+
+We are also asking for a **daily commit** and a **weekly report** of your work, make sure to include these in your proposal.
 
 1. Install the studio from the source using the documentation.
 2. Generate a set of applications using one of the model available in the repository.

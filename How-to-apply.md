@@ -1,5 +1,3 @@
-##How to apply to the GSoC ?
-
 The following procedure is applied to students:
 
 1. Pick up a subject.

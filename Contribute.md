@@ -59,12 +59,12 @@ Clone the source code using the distributed revsion control and source code mana
 
 Get a local copy of the imogene repository with this command:
 ```
-git clone https://code.google.com/p/imogene/
+git clone https://github.com/medes-imps/imogene.git
 ```
 
 Get a copy of the imogene tools repository with this command:
 ```
-git clone https://code.google.com/p/imogene.tools/
+git clone https://github.com/medes-imps/imogene.tools.git
 ```
 
 
